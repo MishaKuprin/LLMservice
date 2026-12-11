@@ -52,7 +52,8 @@
 
 ### 🚀 Запуск системы
 
-1. **Установка зависимостей**:
+**Копирование в raw_data**: 
+Добавить в папку raw_data больше файлов при желании(https://drive.google.com/drive/folders/1M28rZeI7kgVgllqaARfjGKqV347u6-7F?usp=sharing)
 
 **Запуск API**:
 ```bash
