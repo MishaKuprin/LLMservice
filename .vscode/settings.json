@@ -1,0 +1,17 @@
+{
+    "python.terminal.useEnvFile": true,
+
+    "terminal.integrated.env.linux": {
+        "PYTHONPATH": "${workspaceFolder}:${env:PYTHONPATH}"
+    },
+
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}"
+    ],
+
+    "jupyter.notebookFileRoot": "${workspaceFolder}",
+
+    "jupyter.runStartupCommands": [
+        "import sys, os; sys.path.insert(0, os.getcwd())"
+    ]
+}

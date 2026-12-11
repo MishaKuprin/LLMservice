@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"          # FastAPI наружу
+      # порт 8000 (Chroma) НЕ пробрасываем — он нужен только внутри контейнера
+    env_file:
+      - .env
+    volumes:
+      - chroma_data:/app/chroma_data   # данные Chroma переживают перезапуск
+    restart: unless-stopped
+
+volumes:
+  chroma_data:

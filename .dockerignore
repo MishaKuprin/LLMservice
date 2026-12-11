@@ -1,0 +1,10 @@
+.gpu
+.venv
+venv
+__pycache__
+*.pyc
+.git
+.env
+chroma_data
+data
+*.log
